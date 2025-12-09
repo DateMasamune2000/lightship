@@ -1,4 +1,4 @@
-INSTALLDIR=/home/bondrewd
+INSTALLDIR=$(HOME)/.local/bin
 
 all: debug install
 
@@ -9,4 +9,4 @@ lightship: main.c
 	gcc main.c -o lightship
 
 install: lightship
-	cp ./lightship $(INSTALLDIR)/.local/bin
+	cp ./lightship $(INSTALLDIR)
